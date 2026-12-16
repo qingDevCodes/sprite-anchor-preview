@@ -6,10 +6,14 @@
 
 ![在 Chrome 中运行的中文试玩版](sprite-anchor-preview-zh.png)
 
-Sprite Anchor 已入驻[爱发电](https://afdian.com/a/spriteanchor)，付费商品待上线。
+## 导出自己的动画帧
 
-完整版可导出自定义 PNG 和 JSON，每张精灵图最多 64 帧。中国大陆拟一次性售价 **¥19.90**，付费销售待上线。
+**[在爱发电购买中文完整版 · ¥19.90](https://afdian.com/item/06df105ae94111f1a09e52540025c377)**，一次购买，每批最多 64 帧，可导出自定义 PNG 精灵图及 JSON 坐标。
 
-**[登记 ¥19.90 购买意向](https://github.com/qingDevCodes/sprite-anchor-preview/issues/new?title=%E6%84%BF%E6%84%8F%E4%BB%A5%20%C2%A519.90%20%E8%B4%AD%E4%B9%B0%20Sprite%20Anchor)**。登记会创建公开 Issue，无需付款。也欢迎单独反馈使用问题，填写浏览器、帧数和期待的效果即可。
+1. 先用上方免费试玩版确认对齐效果。阴影、拖尾和跳跃帧可能影响脚底线。
+2. 购买后从爱发电自动回复中复制领取码，下载[离线领取页](https://github.com/qingDevCodes/sprite-anchor-preview/releases/download/v0.1.2/sprite-anchor-download-zh.html)。
+3. 用桌面 Chrome 打开领取页，输入领取码下载 ZIP。解压后打开 `sprite-anchor-zh.html` 即可离线使用。
+
+如有下载或订单问题，请在爱发电私信联系。请勿在公开 Issue 中发送领取码或订单信息。
 
 [English preview](https://github.com/qingDevCodes/sprite-anchor-preview/releases/tag/v0.1.0)
